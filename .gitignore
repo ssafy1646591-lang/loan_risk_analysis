@@ -1,0 +1,10 @@
+data/*.sqlite
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+STUDY.md
+CLAUDE.md
+CODE_GUIDE.md
+portfolio/
